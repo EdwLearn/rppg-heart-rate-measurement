@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual Environment
+rppg_env/
+venv/
+env/
+
+# Data files (too large for git)
+data/datasets/scamps/raw/*.mat
+data/datasets/scamps/raw/*.tar.gz
+data/datasets/scamps/raw/*.csv
+data/datasets/scamps/raw/scamps_videos_example/
+data/datasets/scamps/raw/scamps_waveforms_csv/
+
+# Keep directory structure but not large files
+!data/datasets/scamps/raw/.gitkeep
+!data/datasets/ubfc/.gitkeep
+!data/datasets/pure/.gitkeep
+
+# Model checkpoints
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Results
+results/*.png
+results/*.jpg
+results/*.pdf
+
+# Temporary files
+temp_download/
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
