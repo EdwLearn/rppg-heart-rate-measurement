@@ -34,13 +34,19 @@ This project develops a custom rPPG model using synthetic SCAMPS dataset to:
 python -m venv rppg_env
 source rppg_env/bin/activate  # Linux/Mac
 pip install -r requirements.txt
+```
 ## 2. Download SCAMPS Dataset:
+```bash
 cd data/datasets/scamps/raw
 wget https://facesyntheticspubwedata.z6.web.core.windows.net/neurips-2022/scamps_videos_example.tar.gz
 tar -xzf scamps_videos_example.tar.gz
+```
 ## 3. Explore Data:
+```bash
 jupyter notebook notebooks/02_scamps_exploration.ipynb
+```
 # 📁 Project Structure
+```bash
 rppg_project/
 ├── data/
 │   ├── datasets/scamps/raw/    # SCAMPS synthetic data
@@ -55,6 +61,7 @@ rppg_project/
 ├── experiments/               # Training experiments
 ├── checkpoints/              # Model checkpoints
 └── results/                  # Results and visualizations
+```
 🎯 Performance Targets
 
 MAE: < 5 BPM (Mean Absolute Error)
